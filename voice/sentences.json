@@ -1,0 +1,126 @@
+{
+ "full_duration": 56.727917,
+ "sentence_sum_raw": 63.12979,
+ "scale": 0.8985918850672558,
+ "sentences": [
+  {
+   "sentence": "Ivan Chisov fell seven thousand metres without an open parachute, and the snow caught him.",
+   "start": 0.0,
+   "end": 3.982,
+   "duration": 3.982,
+   "words": 15
+  },
+  {
+   "sentence": "In January nineteen forty-two, he was the navigator aboard a Soviet Ilyushin Il-four bomber.",
+   "start": 3.982,
+   "end": 8.47,
+   "duration": 4.488,
+   "words": 14
+  },
+  {
+   "sentence": "It was winter on the Eastern Front, and deep snow covered every field and ravine below.",
+   "start": 8.47,
+   "end": 12.932,
+   "duration": 4.461,
+   "words": 16
+  },
+  {
+   "sentence": "German fighters attacked, the bomber was crippled, and the crew were ordered to bail out.",
+   "start": 12.932,
+   "end": 16.861,
+   "duration": 3.929,
+   "words": 15
+  },
+  {
+   "sentence": "Ivan jumped from about seven thousand metres, but deliberately kept his parachute closed.",
+   "start": 16.861,
+   "end": 20.843,
+   "duration": 3.982,
+   "words": 13
+  },
+  {
+   "sentence": "An open canopy would have made him an easy target while the battle raged around him.",
+   "start": 20.843,
+   "end": 24.585,
+   "duration": 3.743,
+   "words": 16
+  },
+  {
+   "sentence": "He planned to fall clear first, then pull the cord lower down.",
+   "start": 24.585,
+   "end": 27.582,
+   "duration": 2.997,
+   "words": 12
+  },
+  {
+   "sentence": "Luckily, he had a parachute.",
+   "start": 27.582,
+   "end": 29.355,
+   "duration": 1.772,
+   "words": 5
+  },
+  {
+   "sentence": "Unluckily, the thin air knocked him unconscious before he could use it.",
+   "start": 29.355,
+   "end": 32.485,
+   "duration": 3.13,
+   "words": 12
+  },
+  {
+   "sentence": "He struck the snowy edge of a ravine at perhaps two hundred kilometres an hour.",
+   "start": 32.485,
+   "end": 36.228,
+   "duration": 3.743,
+   "words": 15
+  },
+  {
+   "sentence": "Then he slid, rolled and ploughed through deep snow to the bottom.",
+   "start": 36.228,
+   "end": 39.278,
+   "duration": 3.05,
+   "words": 12
+  },
+  {
+   "sentence": "It is like jumping into a giant cushion instead of onto a frozen lake.",
+   "start": 39.278,
+   "end": 42.861,
+   "duration": 3.583,
+   "words": 14
+  },
+  {
+   "sentence": "The snow gave way and the slope spread his stop over a long, tumbling slide.",
+   "start": 42.861,
+   "end": 46.63,
+   "duration": 3.769,
+   "words": 15
+  },
+  {
+   "sentence": "Cavalrymen who had seen him fall rushed over, expecting the worst, and found him alive.",
+   "start": 46.63,
+   "end": 50.745,
+   "duration": 4.115,
+   "words": 15
+  },
+  {
+   "sentence": "He recovered, and three months later he was flying again.",
+   "start": 50.745,
+   "end": 53.316,
+   "duration": 2.571,
+   "words": 10
+  },
+  {
+   "sentence": "The parachute never opened.",
+   "start": 53.316,
+   "end": 54.956,
+   "duration": 1.639,
+   "words": 4
+  },
+  {
+   "sentence": "The winter did its job instead.",
+   "start": 54.956,
+   "end": 56.728,
+   "duration": 1.772,
+   "words": 6
+  }
+ ]
+}

@@ -1,0 +1,1047 @@
+[
+ {
+  "word": "Ivan",
+  "start": 0.0,
+  "end": 0.188
+ },
+ {
+  "word": "Chisov",
+  "start": 0.228,
+  "end": 0.491
+ },
+ {
+  "word": "fell",
+  "start": 0.531,
+  "end": 0.719
+ },
+ {
+  "word": "seven",
+  "start": 0.759,
+  "end": 0.985
+ },
+ {
+  "word": "thousand",
+  "start": 1.025,
+  "end": 1.363
+ },
+ {
+  "word": "metres",
+  "start": 1.403,
+  "end": 1.667
+ },
+ {
+  "word": "without",
+  "start": 1.707,
+  "end": 2.008
+ },
+ {
+  "word": "an",
+  "start": 2.048,
+  "end": 2.16
+ },
+ {
+  "word": "open",
+  "start": 2.2,
+  "end": 2.388
+ },
+ {
+  "word": "parachute,",
+  "start": 2.428,
+  "end": 2.842
+ },
+ {
+  "word": "and",
+  "start": 2.882,
+  "end": 3.032
+ },
+ {
+  "word": "the",
+  "start": 3.072,
+  "end": 3.223
+ },
+ {
+  "word": "snow",
+  "start": 3.263,
+  "end": 3.451
+ },
+ {
+  "word": "caught",
+  "start": 3.491,
+  "end": 3.754
+ },
+ {
+  "word": "him.",
+  "start": 3.794,
+  "end": 3.982
+ },
+ {
+  "word": "In",
+  "start": 3.982,
+  "end": 4.11
+ },
+ {
+  "word": "January",
+  "start": 4.15,
+  "end": 4.492
+ },
+ {
+  "word": "nineteen",
+  "start": 4.532,
+  "end": 4.916
+ },
+ {
+  "word": "forty-two,",
+  "start": 4.956,
+  "end": 5.425
+ },
+ {
+  "word": "he",
+  "start": 5.465,
+  "end": 5.593
+ },
+ {
+  "word": "was",
+  "start": 5.633,
+  "end": 5.804
+ },
+ {
+  "word": "the",
+  "start": 5.844,
+  "end": 6.014
+ },
+ {
+  "word": "navigator",
+  "start": 6.054,
+  "end": 6.481
+ },
+ {
+  "word": "aboard",
+  "start": 6.521,
+  "end": 6.82
+ },
+ {
+  "word": "a",
+  "start": 6.86,
+  "end": 6.945
+ },
+ {
+  "word": "Soviet",
+  "start": 6.985,
+  "end": 7.284
+ },
+ {
+  "word": "Ilyushin",
+  "start": 7.324,
+  "end": 7.708
+ },
+ {
+  "word": "Il-four",
+  "start": 7.748,
+  "end": 8.089
+ },
+ {
+  "word": "bomber.",
+  "start": 8.129,
+  "end": 8.47
+ },
+ {
+  "word": "It",
+  "start": 8.47,
+  "end": 8.602
+ },
+ {
+  "word": "was",
+  "start": 8.642,
+  "end": 8.817
+ },
+ {
+  "word": "winter",
+  "start": 8.857,
+  "end": 9.165
+ },
+ {
+  "word": "on",
+  "start": 9.205,
+  "end": 9.336
+ },
+ {
+  "word": "the",
+  "start": 9.376,
+  "end": 9.552
+ },
+ {
+  "word": "Eastern",
+  "start": 9.592,
+  "end": 9.943
+ },
+ {
+  "word": "Front,",
+  "start": 9.983,
+  "end": 10.29
+ },
+ {
+  "word": "and",
+  "start": 10.33,
+  "end": 10.505
+ },
+ {
+  "word": "deep",
+  "start": 10.545,
+  "end": 10.765
+ },
+ {
+  "word": "snow",
+  "start": 10.805,
+  "end": 11.024
+ },
+ {
+  "word": "covered",
+  "start": 11.064,
+  "end": 11.415
+ },
+ {
+  "word": "every",
+  "start": 11.455,
+  "end": 11.719
+ },
+ {
+  "word": "field",
+  "start": 11.759,
+  "end": 12.022
+ },
+ {
+  "word": "and",
+  "start": 12.062,
+  "end": 12.237
+ },
+ {
+  "word": "ravine",
+  "start": 12.277,
+  "end": 12.585
+ },
+ {
+  "word": "below.",
+  "start": 12.625,
+  "end": 12.932
+ },
+ {
+  "word": "German",
+  "start": 12.932,
+  "end": 13.194
+ },
+ {
+  "word": "fighters",
+  "start": 13.234,
+  "end": 13.571
+ },
+ {
+  "word": "attacked,",
+  "start": 13.611,
+  "end": 13.985
+ },
+ {
+  "word": "the",
+  "start": 14.025,
+  "end": 14.175
+ },
+ {
+  "word": "bomber",
+  "start": 14.215,
+  "end": 14.477
+ },
+ {
+  "word": "was",
+  "start": 14.517,
+  "end": 14.666
+ },
+ {
+  "word": "crippled,",
+  "start": 14.706,
+  "end": 15.081
+ },
+ {
+  "word": "and",
+  "start": 15.121,
+  "end": 15.271
+ },
+ {
+  "word": "the",
+  "start": 15.311,
+  "end": 15.46
+ },
+ {
+  "word": "crew",
+  "start": 15.5,
+  "end": 15.687
+ },
+ {
+  "word": "were",
+  "start": 15.727,
+  "end": 15.915
+ },
+ {
+  "word": "ordered",
+  "start": 15.955,
+  "end": 16.254
+ },
+ {
+  "word": "to",
+  "start": 16.294,
+  "end": 16.406
+ },
+ {
+  "word": "bail",
+  "start": 16.446,
+  "end": 16.633
+ },
+ {
+  "word": "out.",
+  "start": 16.673,
+  "end": 16.861
+ },
+ {
+  "word": "Ivan",
+  "start": 16.861,
+  "end": 17.055
+ },
+ {
+  "word": "jumped",
+  "start": 17.095,
+  "end": 17.368
+ },
+ {
+  "word": "from",
+  "start": 17.408,
+  "end": 17.602
+ },
+ {
+  "word": "about",
+  "start": 17.642,
+  "end": 17.876
+ },
+ {
+  "word": "seven",
+  "start": 17.916,
+  "end": 18.149
+ },
+ {
+  "word": "thousand",
+  "start": 18.189,
+  "end": 18.539
+ },
+ {
+  "word": "metres,",
+  "start": 18.579,
+  "end": 18.891
+ },
+ {
+  "word": "but",
+  "start": 18.931,
+  "end": 19.086
+ },
+ {
+  "word": "deliberately",
+  "start": 19.126,
+  "end": 19.632
+ },
+ {
+  "word": "kept",
+  "start": 19.672,
+  "end": 19.867
+ },
+ {
+  "word": "his",
+  "start": 19.907,
+  "end": 20.062
+ },
+ {
+  "word": "parachute",
+  "start": 20.102,
+  "end": 20.492
+ },
+ {
+  "word": "closed.",
+  "start": 20.532,
+  "end": 20.843
+ },
+ {
+  "word": "An",
+  "start": 20.843,
+  "end": 20.954
+ },
+ {
+  "word": "open",
+  "start": 20.994,
+  "end": 21.179
+ },
+ {
+  "word": "canopy",
+  "start": 21.219,
+  "end": 21.477
+ },
+ {
+  "word": "would",
+  "start": 21.517,
+  "end": 21.739
+ },
+ {
+  "word": "have",
+  "start": 21.779,
+  "end": 21.964
+ },
+ {
+  "word": "made",
+  "start": 22.004,
+  "end": 22.189
+ },
+ {
+  "word": "him",
+  "start": 22.229,
+  "end": 22.377
+ },
+ {
+  "word": "an",
+  "start": 22.417,
+  "end": 22.528
+ },
+ {
+  "word": "easy",
+  "start": 22.568,
+  "end": 22.753
+ },
+ {
+  "word": "target",
+  "start": 22.793,
+  "end": 23.051
+ },
+ {
+  "word": "while",
+  "start": 23.091,
+  "end": 23.313
+ },
+ {
+  "word": "the",
+  "start": 23.353,
+  "end": 23.501
+ },
+ {
+  "word": "battle",
+  "start": 23.541,
+  "end": 23.8
+ },
+ {
+  "word": "raged",
+  "start": 23.84,
+  "end": 24.062
+ },
+ {
+  "word": "around",
+  "start": 24.102,
+  "end": 24.361
+ },
+ {
+  "word": "him.",
+  "start": 24.401,
+  "end": 24.585
+ },
+ {
+  "word": "He",
+  "start": 24.585,
+  "end": 24.707
+ },
+ {
+  "word": "planned",
+  "start": 24.747,
+  "end": 25.072
+ },
+ {
+  "word": "to",
+  "start": 25.112,
+  "end": 25.234
+ },
+ {
+  "word": "fall",
+  "start": 25.274,
+  "end": 25.477
+ },
+ {
+  "word": "clear",
+  "start": 25.517,
+  "end": 25.76
+ },
+ {
+  "word": "first,",
+  "start": 25.8,
+  "end": 26.084
+ },
+ {
+  "word": "then",
+  "start": 26.124,
+  "end": 26.327
+ },
+ {
+  "word": "pull",
+  "start": 26.367,
+  "end": 26.57
+ },
+ {
+  "word": "the",
+  "start": 26.61,
+  "end": 26.772
+ },
+ {
+  "word": "cord",
+  "start": 26.812,
+  "end": 27.015
+ },
+ {
+  "word": "lower",
+  "start": 27.055,
+  "end": 27.299
+ },
+ {
+  "word": "down.",
+  "start": 27.339,
+  "end": 27.582
+ },
+ {
+  "word": "Luckily,",
+  "start": 27.582,
+  "end": 28.083
+ },
+ {
+  "word": "he",
+  "start": 28.123,
+  "end": 28.29
+ },
+ {
+  "word": "had",
+  "start": 28.33,
+  "end": 28.552
+ },
+ {
+  "word": "a",
+  "start": 28.592,
+  "end": 28.703
+ },
+ {
+  "word": "parachute.",
+  "start": 28.743,
+  "end": 29.355
+ },
+ {
+  "word": "Unluckily,",
+  "start": 29.355,
+  "end": 29.766
+ },
+ {
+  "word": "the",
+  "start": 29.806,
+  "end": 29.955
+ },
+ {
+  "word": "thin",
+  "start": 29.995,
+  "end": 30.182
+ },
+ {
+  "word": "air",
+  "start": 30.222,
+  "end": 30.372
+ },
+ {
+  "word": "knocked",
+  "start": 30.412,
+  "end": 30.71
+ },
+ {
+  "word": "him",
+  "start": 30.75,
+  "end": 30.9
+ },
+ {
+  "word": "unconscious",
+  "start": 30.94,
+  "end": 31.388
+ },
+ {
+  "word": "before",
+  "start": 31.428,
+  "end": 31.69
+ },
+ {
+  "word": "he",
+  "start": 31.73,
+  "end": 31.842
+ },
+ {
+  "word": "could",
+  "start": 31.882,
+  "end": 32.106
+ },
+ {
+  "word": "use",
+  "start": 32.146,
+  "end": 32.296
+ },
+ {
+  "word": "it.",
+  "start": 32.336,
+  "end": 32.485
+ },
+ {
+  "word": "He",
+  "start": 32.485,
+  "end": 32.604
+ },
+ {
+  "word": "struck",
+  "start": 32.644,
+  "end": 32.923
+ },
+ {
+  "word": "the",
+  "start": 32.963,
+  "end": 33.122
+ },
+ {
+  "word": "snowy",
+  "start": 33.162,
+  "end": 33.401
+ },
+ {
+  "word": "edge",
+  "start": 33.441,
+  "end": 33.64
+ },
+ {
+  "word": "of",
+  "start": 33.68,
+  "end": 33.799
+ },
+ {
+  "word": "a",
+  "start": 33.839,
+  "end": 33.918
+ },
+ {
+  "word": "ravine",
+  "start": 33.958,
+  "end": 34.237
+ },
+ {
+  "word": "at",
+  "start": 34.277,
+  "end": 34.396
+ },
+ {
+  "word": "perhaps",
+  "start": 34.436,
+  "end": 34.755
+ },
+ {
+  "word": "two",
+  "start": 34.795,
+  "end": 34.954
+ },
+ {
+  "word": "hundred",
+  "start": 34.994,
+  "end": 35.312
+ },
+ {
+  "word": "kilometres",
+  "start": 35.352,
+  "end": 35.79
+ },
+ {
+  "word": "an",
+  "start": 35.83,
+  "end": 35.949
+ },
+ {
+  "word": "hour.",
+  "start": 35.989,
+  "end": 36.228
+ },
+ {
+  "word": "Then",
+  "start": 36.228,
+  "end": 36.422
+ },
+ {
+  "word": "he",
+  "start": 36.462,
+  "end": 36.579
+ },
+ {
+  "word": "slid,",
+  "start": 36.619,
+  "end": 36.853
+ },
+ {
+  "word": "rolled",
+  "start": 36.893,
+  "end": 37.166
+ },
+ {
+  "word": "and",
+  "start": 37.206,
+  "end": 37.362
+ },
+ {
+  "word": "ploughed",
+  "start": 37.402,
+  "end": 37.752
+ },
+ {
+  "word": "through",
+  "start": 37.792,
+  "end": 38.104
+ },
+ {
+  "word": "deep",
+  "start": 38.144,
+  "end": 38.339
+ },
+ {
+  "word": "snow",
+  "start": 38.379,
+  "end": 38.573
+ },
+ {
+  "word": "to",
+  "start": 38.613,
+  "end": 38.73
+ },
+ {
+  "word": "the",
+  "start": 38.77,
+  "end": 38.926
+ },
+ {
+  "word": "bottom.",
+  "start": 38.966,
+  "end": 39.278
+ },
+ {
+  "word": "It",
+  "start": 39.278,
+  "end": 39.407
+ },
+ {
+  "word": "is",
+  "start": 39.447,
+  "end": 39.577
+ },
+ {
+  "word": "like",
+  "start": 39.617,
+  "end": 39.832
+ },
+ {
+  "word": "jumping",
+  "start": 39.872,
+  "end": 40.218
+ },
+ {
+  "word": "into",
+  "start": 40.258,
+  "end": 40.473
+ },
+ {
+  "word": "a",
+  "start": 40.513,
+  "end": 40.6
+ },
+ {
+  "word": "giant",
+  "start": 40.64,
+  "end": 40.898
+ },
+ {
+  "word": "cushion",
+  "start": 40.938,
+  "end": 41.283
+ },
+ {
+  "word": "instead",
+  "start": 41.323,
+  "end": 41.669
+ },
+ {
+  "word": "of",
+  "start": 41.709,
+  "end": 41.838
+ },
+ {
+  "word": "onto",
+  "start": 41.878,
+  "end": 42.094
+ },
+ {
+  "word": "a",
+  "start": 42.134,
+  "end": 42.22
+ },
+ {
+  "word": "frozen",
+  "start": 42.26,
+  "end": 42.562
+ },
+ {
+  "word": "lake.",
+  "start": 42.602,
+  "end": 42.861
+ },
+ {
+  "word": "The",
+  "start": 42.861,
+  "end": 43.027
+ },
+ {
+  "word": "snow",
+  "start": 43.067,
+  "end": 43.276
+ },
+ {
+  "word": "gave",
+  "start": 43.316,
+  "end": 43.524
+ },
+ {
+  "word": "way",
+  "start": 43.564,
+  "end": 43.731
+ },
+ {
+  "word": "and",
+  "start": 43.771,
+  "end": 43.938
+ },
+ {
+  "word": "the",
+  "start": 43.978,
+  "end": 44.144
+ },
+ {
+  "word": "slope",
+  "start": 44.184,
+  "end": 44.434
+ },
+ {
+  "word": "spread",
+  "start": 44.474,
+  "end": 44.766
+ },
+ {
+  "word": "his",
+  "start": 44.806,
+  "end": 44.973
+ },
+ {
+  "word": "stop",
+  "start": 45.013,
+  "end": 45.221
+ },
+ {
+  "word": "over",
+  "start": 45.261,
+  "end": 45.47
+ },
+ {
+  "word": "a",
+  "start": 45.51,
+  "end": 45.593
+ },
+ {
+  "word": "long,",
+  "start": 45.633,
+  "end": 45.883
+ },
+ {
+  "word": "tumbling",
+  "start": 45.923,
+  "end": 46.298
+ },
+ {
+  "word": "slide.",
+  "start": 46.338,
+  "end": 46.63
+ },
+ {
+  "word": "Cavalrymen",
+  "start": 46.63,
+  "end": 47.074
+ },
+ {
+  "word": "who",
+  "start": 47.114,
+  "end": 47.276
+ },
+ {
+  "word": "had",
+  "start": 47.316,
+  "end": 47.478
+ },
+ {
+  "word": "seen",
+  "start": 47.518,
+  "end": 47.72
+ },
+ {
+  "word": "him",
+  "start": 47.76,
+  "end": 47.921
+ },
+ {
+  "word": "fall",
+  "start": 47.961,
+  "end": 48.163
+ },
+ {
+  "word": "rushed",
+  "start": 48.203,
+  "end": 48.486
+ },
+ {
+  "word": "over,",
+  "start": 48.526,
+  "end": 48.768
+ },
+ {
+  "word": "expecting",
+  "start": 48.808,
+  "end": 49.212
+ },
+ {
+  "word": "the",
+  "start": 49.252,
+  "end": 49.414
+ },
+ {
+  "word": "worst,",
+  "start": 49.454,
+  "end": 49.737
+ },
+ {
+  "word": "and",
+  "start": 49.777,
+  "end": 49.938
+ },
+ {
+  "word": "found",
+  "start": 49.978,
+  "end": 50.221
+ },
+ {
+  "word": "him",
+  "start": 50.261,
+  "end": 50.422
+ },
+ {
+  "word": "alive.",
+  "start": 50.462,
+  "end": 50.745
+ },
+ {
+  "word": "He",
+  "start": 50.745,
+  "end": 50.86
+ },
+ {
+  "word": "recovered,",
+  "start": 50.9,
+  "end": 51.319
+ },
+ {
+  "word": "and",
+  "start": 51.359,
+  "end": 51.511
+ },
+ {
+  "word": "three",
+  "start": 51.551,
+  "end": 51.78
+ },
+ {
+  "word": "months",
+  "start": 51.82,
+  "end": 52.087
+ },
+ {
+  "word": "later",
+  "start": 52.127,
+  "end": 52.356
+ },
+ {
+  "word": "he",
+  "start": 52.396,
+  "end": 52.51
+ },
+ {
+  "word": "was",
+  "start": 52.55,
+  "end": 52.703
+ },
+ {
+  "word": "flying",
+  "start": 52.743,
+  "end": 53.01
+ },
+ {
+  "word": "again.",
+  "start": 53.05,
+  "end": 53.316
+ },
+ {
+  "word": "The",
+  "start": 53.316,
+  "end": 53.533
+ },
+ {
+  "word": "parachute",
+  "start": 53.573,
+  "end": 54.116
+ },
+ {
+  "word": "never",
+  "start": 54.156,
+  "end": 54.482
+ },
+ {
+  "word": "opened.",
+  "start": 54.522,
+  "end": 54.956
+ },
+ {
+  "word": "The",
+  "start": 54.956,
+  "end": 55.152
+ },
+ {
+  "word": "winter",
+  "start": 55.192,
+  "end": 55.536
+ },
+ {
+  "word": "did",
+  "start": 55.576,
+  "end": 55.773
+ },
+ {
+  "word": "its",
+  "start": 55.813,
+  "end": 56.009
+ },
+ {
+  "word": "job",
+  "start": 56.049,
+  "end": 56.246
+ },
+ {
+  "word": "instead.",
+  "start": 56.286,
+  "end": 56.728
+ }
+]

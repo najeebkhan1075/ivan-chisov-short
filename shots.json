@@ -1,0 +1,13 @@
+{
+ "duration_s": 56.728,
+ "flash": [119, 123],
+ "fps": 30,
+ "note": "1 hook fall to snow ravine golden, 2 Il-4 formation snow fields, 3 winter ravine village cavalry patrol, 4 fighters attack flak crippled, 5 jump parachute closed, 6 fall distant open canopy, 7 cord plan clouds, 8 luckily/unluckily blackout, 9 strike ravine edge spray, 10 slide roll to bottom, 11 cushion vs frozen lake analogy, 12 golden slope slide replay, 13 cavalry gallop find alive golden, 14 hospital recovery wave golden, 15 callback snow wave Il-4 overhead golden",
+ "shots": [
+  {"id": 1, "a": 0, "b": 119}, {"id": 2, "a": 119, "b": 254}, {"id": 3, "a": 254, "b": 388},
+  {"id": 4, "a": 388, "b": 506}, {"id": 5, "a": 506, "b": 625}, {"id": 6, "a": 625, "b": 737},
+  {"id": 7, "a": 737, "b": 827}, {"id": 8, "a": 827, "b": 974}, {"id": 9, "a": 974, "b": 1087},
+  {"id": 10, "a": 1087, "b": 1178}, {"id": 11, "a": 1178, "b": 1286}, {"id": 12, "a": 1286, "b": 1399},
+  {"id": 13, "a": 1399, "b": 1522}, {"id": 14, "a": 1522, "b": 1599}, {"id": 15, "a": 1599, "b": 1702}
+ ]
+}
